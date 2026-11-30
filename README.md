@@ -10,3 +10,5 @@ path was asked for, with a counter that hydrates in the browser.
     tessellate dev      # serve it while you edit
     tessellate test     # run its test
     tessellate deploy   # deploy it to Mosaic
+
+This repository is a template: Mosaic makes a copy of it for each team that deploys the starter.
