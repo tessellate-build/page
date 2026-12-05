@@ -1,5 +1,5 @@
 // The page starter: one page, rendered on the server, with a counter
-// that hydrates in the browser. Edit this file and push, and Mosaic
+// that hydrates in the browser. Edit this file and push, and Tessellate Cloud
 // deploys what you pushed.
 
 /// The page every path answers, rendered for `url`.

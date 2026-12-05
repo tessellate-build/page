@@ -1,6 +1,6 @@
 # Page
 
-Mosaic's smallest starter: one page, rendered on the server for whatever
+Tessellate Cloud's smallest starter: one page, rendered on the server for whatever
 path was asked for, with a counter that hydrates in the browser.
 
 | What | Where |
@@ -9,6 +9,6 @@ path was asked for, with a counter that hydrates in the browser.
 
     tessellate dev      # serve it while you edit
     tessellate test     # run its test
-    tessellate deploy   # deploy it to Mosaic
+    tessellate deploy   # deploy it to Tessellate Cloud
 
-This repository is a template: Mosaic makes a copy of it for each team that deploys the starter.
+This repository is a template: Tessellate Cloud makes a copy of it for each team that deploys the starter.
